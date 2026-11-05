@@ -1,12 +1,12 @@
 # Contrôle des sites
 
-Exécuté le 2026-11-03 21:40 UTC
+Exécuté le 2026-11-05 19:15 UTC (comptage sur le texte visible, sans scripts)
 
 | Site | HTTP | robots.txt | Modèles | Prix | Verdict |
 | --- | --- | --- | --- | --- | --- |
-| www.oyamacar.fr | 200 | autorisé | 20 | 7 | Lisible : candidat |
-| www.medloc-maroc.com | 200 | autorisé | 8 | 3 | Lisible : candidat |
-| gorentcarmarrakech.com | 200 | autorisé | 32 | 4 | Lisible : candidat |
-| www.marrakech-location-voiture.com | 200 | autorisé | 110 | 9 | Lisible : candidat |
-| salascar.com | 200 | autorisé | 70 | 9 | Lisible : candidat |
-| www.carrental-ltd.com | 200 | autorisé | 93 | 7 | Lisible : candidat |
+| www.oyamacar.fr | 200 | autorisé | 10 | 7 | Prix visibles dans le texte : à vérifier avec les extraits |
+| www.medloc-maroc.com | 200 | autorisé | 6 | 3 | Prix visibles dans le texte : à vérifier avec les extraits |
+| gorentcarmarrakech.com | 200 | autorisé | 16 | 3 | Prix visibles dans le texte : à vérifier avec les extraits |
+| www.marrakech-location-voiture.com | 200 | autorisé | 18 | 2 | Peu de données lisibles |
+| salascar.com | 200 | autorisé | 20 | 8 | Prix visibles dans le texte : à vérifier avec les extraits |
+| www.carrental-ltd.com | 200 | autorisé | 15 | 2 | Peu de données lisibles |
