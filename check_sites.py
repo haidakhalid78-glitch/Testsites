@@ -15,7 +15,7 @@ SITES = [
     "https://salascar.com/",
     "https://www.carrental-ltd.com/",
 ]
-UA = "DataPipelineBot/1.0 (contact: ton-email@exemple.com)"
+UA = "TestsitesResearch/1.0 (+https://github.com/haidakhalid78-glitch/Testsites)"
 MODELS = re.compile(r"clio|logan|duster|picanto|sandero|kia|dacia", re.I)
 PRICE = re.compile(r"(\d+[\.,]?\d*)\s?(€|eur\b|dh\b|mad\b)", re.I)
 
